@@ -1,0 +1,39 @@
+# =============================================
+# StudentHub - .gitignore
+# =============================================
+
+# --- Database credentials (PRIVATE!) ---
+php/db.php
+php/config.php
+.env
+.env.local
+
+# --- User uploaded photos/files ---
+uploads/
+
+# --- Debug/Fix files (dangerous on live server) ---
+php/debug_txn.php
+php/fix.php
+php/fix_database.php
+php/fix_password.php
+php/fresh_start.php
+fix_nav.py
+
+# --- Database backup (contains real user data) ---
+db.json
+
+# --- Node.js ---
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# --- OS generated files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editor files ---
+.vscode/
+.idea/
+*.suo
+*.user
